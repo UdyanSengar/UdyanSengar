@@ -9,7 +9,7 @@ I like understanding complex systems, finding their flaws and fixing them. I'm a
 
 B.Tech Computer Science (AI & ML) student at KIIT.
 
-<img src="assets/coder.webp" alt="Illustration: a coder with red headphones, seen from behind, typing code on a laptop. Each green burst from the laptop fills one day of a contribution heat map." width="100%">
+<img src="assets/coder-pixel.webp" alt="Pixel art illustration: a coder with red headphones, seen from behind, typing code on a laptop. Each green burst from the laptop fills one day of a contribution heat map." width="100%">
 
 ## Stack
 
