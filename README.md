@@ -5,7 +5,7 @@
 
 <br>
 
-I like understanding complex systems, finding their flaws and fixing them. I'm actively working on open source, and learning more about AI and backend development so I can take on bigger systems.
+I focus on understanding complex systems, identifying their flaws and engineering solutions. I actively contribute to open source and am deepening my knowledge of AI and backend infrastructure to take on larger, more demanding systems.
 
 B.Tech Computer Science (AI & ML) student at KIIT.
 
