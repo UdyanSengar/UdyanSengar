@@ -35,4 +35,4 @@ B.Tech Computer Science (AI & ML) student at KIIT.
 
 ## Connect with me
 
-<a href="https://www.linkedin.com/in/udyan-sengar"><img src="assets/linkedin.svg" alt="LinkedIn" height="44"></a>
+<a href="https://www.linkedin.com/in/udyan-sengar"><img src="assets/linkedin-icon.svg" alt="LinkedIn" width="40"></a>
